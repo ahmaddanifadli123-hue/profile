@@ -1,1 +1,193 @@
-Hello World
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Achmad Dany Fadli</title>
+    <style>
+        :root {
+            --primary-color: #2563eb;
+            --secondary-color: #1e293b;
+            --accent-color: #3b82f6;
+            --bg-color: #f8fafc;
+            --text-color: #334155;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .profile-card {
+            background: white;
+            width: 100%;
+            max-width: 450px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            overflow: hidden;
+            transition: transform 0.3s ease;
+        }
+
+        .profile-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .header-bg {
+            background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+            height: 120px;
+        }
+
+        .profile-content {
+            padding: 30px;
+            text-align: center;
+            position: relative;
+        }
+
+        .profile-img {
+            width: 110px;
+            height: 110px;
+            background: #e2e8f0;
+            border: 5px solid white;
+            border-radius: 50%;
+            margin: -85px auto 15px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 40px;
+            font-weight: bold;
+            color: var(--primary-color);
+        }
+
+        h1 {
+            font-size: 1.5rem;
+            color: var(--secondary-color);
+            margin-bottom: 5px;
+        }
+
+        .tagline {
+            color: var(--primary-color);
+            font-weight: 600;
+            font-size: 0.9rem;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin-bottom: 25px;
+            text-align: left;
+        }
+
+        .info-item {
+            background: #f1f5f9;
+            padding: 12px;
+            border-radius: 12px;
+        }
+
+        .info-item span {
+            display: block;
+            font-size: 0.75rem;
+            color: #64748b;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .info-item p {
+            font-weight: 600;
+            font-size: 0.9rem;
+            color: var(--secondary-color);
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 8px;
+            margin-top: 10px;
+        }
+
+        .skill-badge {
+            background: #dbeafe;
+            color: var(--primary-color);
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+
+        .btn-contact {
+            display: block;
+            width: 100%;
+            padding: 12px;
+            background: var(--secondary-color);
+            color: white;
+            text-decoration: none;
+            border-radius: 10px;
+            margin-top: 25px;
+            font-weight: 600;
+            transition: opacity 0.3s;
+        }
+
+        .btn-contact:hover {
+            opacity: 0.9;
+        }
+
+        @media (max-width: 400px) {
+            .info-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="profile-card">
+        <div class="header-bg"></div>
+        <div class="profile-content">
+            <div class="profile-img">AD</div>
+            <h1>Achmad Dany Fadli</h1>
+            <span class="tagline">Tech Enthusiast & Future Engineer</span>
+            
+            <div class="info-grid">
+                <div class="info-item">
+                    <span>Program Studi</span>
+                    <p>Informatika</p>
+                </div>
+                <div class="info-item">
+                    <span>Semester</span>
+                    <p>4 (Empat)</p>
+                </div>
+                <div class="info-item" style="grid-column: span 2;">
+                    <span>Kampus</span>
+                    <p>La Tansa Mashiro</p>
+                </div>
+            </div>
+
+            <div class="skills">
+                <span class="skill-badge">Algorithms</span>
+                <span class="skill-badge">Networking</span>
+                <span class="skill-badge">Data Science</span>
+                <span class="skill-badge">UI/UX</span>
+            </div>
+
+            <a href="#" class="btn-contact">Hubungi Saya</a>
+        </div>
+    </div>
+
+</body>
+</html>
+
